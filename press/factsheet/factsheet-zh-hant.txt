@@ -8,7 +8,7 @@ VERMILION — 繁體中文
 支援語言: 한국어 (Korean) · 日本語 (Japanese) · 繁體中文 (Traditional Chinese) · English
 上架日期: 2026-09-17
 開發: 兩人開發團隊（Travelic Games）
-App Store: https://apps.apple.com/app/id6795466218?pt=129231526&ct=web-zh&mt=8
+App Store: https://apps.apple.com/app/id6795466218?pt=129231526&ct=web-press-zh&mt=8
 聯絡方式: https://aucus.github.io/vermilion-legal/
 Privacy: https://aucus.github.io/vermilion-legal/privacy-policy.html
 Web: https://aucus.github.io/vermilion-game/zh-hant/
